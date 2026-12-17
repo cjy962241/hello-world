@@ -1,1 +1,2 @@
 This is stuff.txt for Lab 05 GitHub 101.
+This line was added after editing the file locally.
